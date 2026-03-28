@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayac - Ana Sayac</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#b28cff",
+              "outline": "#7a7287",
+              "on-tertiary-container": "#1f0001",
+              "secondary-container": "#4a3d7c",
+              "tertiary": "#ff716a",
+              "tertiary-container": "#fd4e4d",
+              "surface-variant": "#292239",
+              "secondary-fixed-dim": "#c9baff",
+              "error-dim": "#d73357",
+              "primary": "#bd9dff",
+              "secondary": "#c3b4fc",
+              "inverse-primary": "#742fe5",
+              "on-secondary-container": "#d5c9ff",
+              "primary-dim": "#8a4cfc",
+              "on-tertiary-fixed-variant": "#79000e",
+              "on-surface-variant": "#b0a7be",
+              "surface-container-lowest": "#000000",
+              "on-primary-fixed-variant": "#390083",
+              "surface": "#100b1b",
+              "inverse-surface": "#fef7ff",
+              "on-tertiary": "#490005",
+              "tertiary-fixed-dim": "#ff7b74",
+              "on-primary-fixed": "#000000",
+              "on-primary": "#3c0089",
+              "on-error-container": "#ffb2b9",
+              "tertiary-fixed": "#ff928b",
+              "primary-fixed-dim": "#a67aff",
+              "on-secondary-fixed": "#372a68",
+              "on-primary-container": "#2e006c",
+              "surface-container-low": "#161022",
+              "background": "#100b1b",
+              "error": "#ff6e84",
+              "secondary-dim": "#b6a7ee",
+              "surface-container-high": "#231c32",
+              "on-background": "#ece1f9",
+              "inverse-on-surface": "#595265",
+              "on-error": "#490013",
+              "outline-variant": "#4b4558",
+              "surface-container": "#1c162a",
+              "surface-bright": "#302841",
+              "primary-fixed": "#b28cff",
+              "on-secondary": "#3d306f",
+              "tertiary-dim": "#ff716a",
+              "error-container": "#a70138",
+              "surface-tint": "#bd9dff",
+              "surface-dim": "#100b1b",
+              "on-surface": "#ece1f9",
+              "on-secondary-fixed-variant": "#544786",
+              "surface-container-highest": "#292239",
+              "secondary-fixed": "#d6cbff",
+              "on-tertiary-fixed": "#3a0003"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #100b1b;
+            color: #ece1f9;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            background: rgba(41, 34, 57, 0.4);
+        }
+        .glow-effect {
+            box-shadow: 0px 0px 40px rgba(189, 157, 255, 0.15);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-[#100b1b] z-50 shadow-[0px_0px_15px_rgba(189,157,255,0.1)]">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<span class="text-xl font-headline font-bold text-[#bd9dff] tracking-tighter">Sayac</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-[#ece1f9]/60 hover:bg-[#292239] transition-colors rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<button class="p-2 text-[#ece1f9]/60 hover:bg-[#292239] transition-colors rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined">history</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center justify-center px-6 py-12 relative overflow-hidden">
+<!-- Background Aesthetic Element -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+<!-- The Counter Module -->
+<section class="w-full max-w-md flex flex-col gap-12 items-center relative z-10">
+<div class="text-center">
+<p class="font-label text-sm uppercase tracking-[0.2em] text-primary/60 mb-2">Current Session</p>
+<h2 class="font-headline text-xl font-medium text-on-surface">Daily Progress</h2>
+</div>
+<!-- Signature Counter Card -->
+<div class="w-full aspect-square md:aspect-video flex items-center justify-center bg-surface-container-highest rounded-[32px] glow-effect relative overflow-hidden group">
+<!-- Subtle Radial Glow behind number -->
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent opacity-50"></div>
+<!-- Counter Value -->
+<div class="relative flex flex-col items-center">
+<span class="font-headline text-[120px] md:text-[160px] leading-none font-bold text-primary tracking-tighter selection:bg-transparent">42</span>
+<div class="flex items-center gap-2 mt-2 px-4 py-1 rounded-full bg-surface-container-high/50 border border-outline-variant/10">
+<span class="material-symbols-outlined text-sm text-primary" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+<span class="text-xs font-medium text-on-surface-variant">+12% from average</span>
+</div>
+</div>
+<!-- Decorative corner accents -->
+<div class="absolute top-8 left-8 w-8 h-8 border-t-2 border-l-2 border-primary/20 rounded-tl-lg"></div>
+<div class="absolute bottom-8 right-8 w-8 h-8 border-b-2 border-r-2 border-primary/20 rounded-br-lg"></div>
+</div>
+<!-- Quick Action Stats -->
+<div class="grid grid-cols-2 gap-4 w-full">
+<div class="p-4 rounded-2xl bg-surface-container-low flex flex-col gap-1">
+<span class="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">Last Activity</span>
+<span class="text-sm font-medium">2 mins ago</span>
+</div>
+<div class="p-4 rounded-2xl bg-surface-container-low flex flex-col gap-1">
+<span class="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">Target</span>
+<span class="text-sm font-medium">100 Units</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Controls -->
+<!-- Applying "BottomNavBar" shared component shell logic -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-8 pb-10 pt-6 bg-[#100b1b]/80 backdrop-blur-xl rounded-t-[32px] shadow-[0px_-10px_30px_rgba(0,0,0,0.5)]">
+<!-- Decrement Button -->
+<button aria-label="Decrement" class="flex flex-col items-center justify-center text-[#bd9dff] bg-[#292239] rounded-full p-6 w-20 h-20 hover:brightness-110 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined text-3xl">remove</span>
+<span class="hidden">Decrement</span>
+</button>
+<!-- Reset Button (Semantic High-Focus for Reset Action) -->
+<button aria-label="Reset" class="flex flex-col items-center justify-center bg-surface-container-highest border border-tertiary/20 text-tertiary rounded-full p-4 w-16 h-16 hover:bg-tertiary/10 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined text-2xl">restart_alt</span>
+<span class="hidden">Reset</span>
+</button>
+<!-- Increment Button (Active Priority) -->
+<button aria-label="Increment" class="flex flex-col items-center justify-center bg-gradient-to-br from-[#bd9dff] to-[#8a4cfc] text-[#100b1b] rounded-full p-6 w-20 h-20 shadow-[0px_0px_20px_rgba(189,157,255,0.4)] hover:brightness-110 transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">add</span>
+<span class="hidden">Increment</span>
+</button>
+</nav>
+<!-- Visual Polish: Content Spacer for fixed bottom nav -->
+<div class="h-32 w-full"></div>
+</body></html>

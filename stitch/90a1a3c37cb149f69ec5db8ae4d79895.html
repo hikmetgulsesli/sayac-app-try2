@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#4a3d7c",
+              "surface-container-highest": "#383244",
+              "on-surface-variant": "#ccc3d8",
+              "on-primary": "#3f008e",
+              "inverse-primary": "#732ee4",
+              "surface-container": "#221d2e",
+              "secondary-container": "#4a3d7c",
+              "outline": "#958da1",
+              "tertiary-fixed": "#ffdad7",
+              "inverse-on-surface": "#332e3f",
+              "surface-bright": "#3c3648",
+              "primary-fixed": "#eaddff",
+              "tertiary-fixed-dim": "#ffb3ad",
+              "inverse-surface": "#e9def6",
+              "on-primary-fixed-variant": "#5a00c6",
+              "on-error": "#690005",
+              "surface-variant": "#383244",
+              "primary-fixed-dim": "#d2bbff",
+              "error": "#ffb4ab",
+              "on-tertiary": "#68000a",
+              "surface-dim": "#161121",
+              "surface-container-high": "#2d2739",
+              "primary-container": "#7c3aed",
+              "surface-container-lowest": "#100b1b",
+              "on-tertiary-fixed-variant": "#930013",
+              "secondary-fixed-dim": "#ccbeff",
+              "surface-container-low": "#1e1929",
+              "tertiary": "#ffb3ad",
+              "primary": "#d2bbff",
+              "on-secondary-container": "#baabf3",
+              "surface-tint": "#d2bbff",
+              "on-background": "#e9def6",
+              "error-container": "#93000a",
+              "outline-variant": "#4a4455",
+              "tertiary-container": "#c6252b",
+              "background": "#161121",
+              "on-tertiary-container": "#ffdfdc",
+              "on-primary-container": "#ede0ff",
+              "on-secondary-fixed": "#1e0e4e",
+              "on-tertiary-fixed": "#410004",
+              "on-error-container": "#ffdad6",
+              "on-primary-fixed": "#25005a",
+              "secondary-fixed": "#e7deff",
+              "on-secondary": "#332664",
+              "on-surface": "#e9def6",
+              "surface": "#161121",
+              "secondary": "#ccbeff"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk", "sans-serif"],
+              "body": ["Inter", "sans-serif"],
+              "label": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0F0A1A;
+            color: #e9def6;
+            font-family: 'Inter', sans-serif;
+        }
+        .kinetic-tap:active {
+            transform: scale(0.97);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col">
+<!-- Shared TopAppBar Component -->
+<header class="fixed top-0 w-full z-50 bg-[#161121]/70 backdrop-blur-xl shadow-[0_40px_40px_0_rgba(0,0,0,0.08)]">
+<div class="flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center">
+<span class="material-symbols-outlined text-[#D2BBFF] mr-4" data-icon="menu">menu</span>
+</div>
+<h1 class="font-['Space_Grotesk'] font-bold text-[#D2BBFF] text-xl tracking-tight">Sayac</h1>
+<div class="w-6"></div> <!-- Spacer for centering -->
+</div>
+</header>
+<main class="flex-1 flex flex-col pt-24 px-6 pb-12 max-w-md mx-auto w-full">
+<!-- Large Counter Section -->
+<section class="flex flex-col items-center justify-center py-10 mb-10">
+<div class="w-full aspect-square max-w-[280px] bg-[#1A1030] rounded-[2rem] flex flex-col items-center justify-center shadow-2xl relative overflow-hidden group">
+<!-- Decorative background elements -->
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary-container/10 blur-[60px] rounded-full"></div>
+<div class="absolute -bottom-10 -left-10 w-32 h-32 bg-tertiary-container/5 blur-[60px] rounded-full"></div>
+<span class="text-on-surface-variant font-label text-xs tracking-widest uppercase mb-4 opacity-60">GÜNCEL SAYI</span>
+<div class="font-headline font-bold text-[3.5rem] leading-none text-primary tracking-tighter transition-all duration-300 group-hover:scale-110">
+                    42
+                </div>
+</div>
+</section>
+<!-- Vertical Button Stack -->
+<div class="flex flex-col gap-[0.75rem] w-full">
+<!-- Increment Button -->
+<button class="kinetic-tap h-[56px] w-full bg-primary-container rounded-[12px] flex items-center justify-center gap-3 transition-transform duration-200">
+<span class="material-symbols-outlined text-on-primary-container" data-icon="add" style="font-variation-settings: 'FILL' 0, 'wght' 600;">add</span>
+<span class="font-headline font-bold text-on-primary-container tracking-tight">Arttır</span>
+</button>
+<!-- Reset Button -->
+<button class="kinetic-tap h-[56px] w-full bg-transparent border-2 border-tertiary-container/30 rounded-[12px] flex items-center justify-center gap-3 transition-transform duration-200 group hover:bg-tertiary-container/10">
+<span class="material-symbols-outlined text-tertiary group-hover:scale-110 transition-transform" data-icon="refresh">refresh</span>
+<span class="font-headline font-bold text-tertiary tracking-tight">Sıfırla</span>
+</button>
+<!-- Decrement Button -->
+<button class="kinetic-tap h-[56px] w-full bg-surface-container-high rounded-[12px] flex items-center justify-center gap-3 transition-transform duration-200">
+<span class="material-symbols-outlined text-primary" data-icon="remove" style="font-variation-settings: 'FILL' 0, 'wght' 600;">remove</span>
+<span class="font-headline font-bold text-primary tracking-tight">Azalt</span>
+</button>
+</div>
+<!-- Decorative Footer Info -->
+<footer class="mt-auto pt-12 flex flex-col items-start opacity-40">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="history">history</span>
+<p class="text-[0.75rem] font-body">Son güncelleme: Az önce</p>
+</div>
+<p class="text-[0.75rem] font-body">Hedef: 100 sayım</p>
+</footer>
+</main>
+<!-- Background texture/glow for Kinetic Monolith feel -->
+<div class="fixed inset-0 -z-10 pointer-events-none overflow-hidden">
+<div class="absolute top-[20%] left-[-10%] w-[60%] h-[40%] bg-primary-container/5 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-[-5%] right-[-10%] w-[50%] h-[30%] bg-[#4a3d7c]/10 blur-[100px] rounded-full"></div>
+</div>
+</body></html>
